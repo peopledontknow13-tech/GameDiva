@@ -1,0 +1,58 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #f7efe3 0%, #f3e4cf 100%);
+  color: #3f2d1f;
+}
+
+.preview-page {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 18px;
+}
+
+.preview-header h1 {
+  margin: 0;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.preview-header p {
+  margin: 6px 0 0;
+}
+
+.preview-section { margin-top: 18px; }
+
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.preview-card {
+  background: #fff9f2;
+  border: 2px solid #e8cfb0;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.preview-card h3 { margin: 0 0 8px; }
+.preview-card p { margin: 8px 0 0; font-size: 0.92rem; }
+
+.svg-wrap {
+  min-height: 120px;
+  background: #ffffff;
+  border: 1px dashed #e5c6a0;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  padding: 8px;
+}
+
+.station-wrap svg {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+}

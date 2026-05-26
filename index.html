@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sandwich Shop Simulator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="preview-page">
+      <section id="main-menu" class="screen">
+        <h1>🥪 Sandwich Shop</h1>
+        <p>Build the order before time runs out.</p>
+        <p>High Score: <strong id="menu-high-score">0</strong></p>
+        <button id="play-btn" class="btn">▶ Play</button>
+      </section>
+
+      <section id="game-screen" class="screen" hidden>
+        <header>
+          <p>Score: <strong id="score">0</strong> | High: <strong id="high-score">0</strong></p>
+          <p>Lives: <span id="lives">❤️❤️❤️</span></p>
+          <p>Time: <span id="timer-text">0.0s</span></p>
+          <div class="timer-track"><div id="timer-bar" class="timer-bar"></div></div>
+        </header>
+
+        <section>
+          <h2 id="order-name">Order</h2>
+          <p id="order-sequence"></p>
+        </section>
+
+        <section>
+          <h3>Stations</h3>
+          <div class="station-actions">
+            <button id="tap-pan" class="btn station-btn">🍳 Pan</button>
+            <button id="tap-toaster" class="btn station-btn">🍞 Toaster</button>
+            <button id="place-btn" class="btn" hidden>📥 Place</button>
+          </div>
+          <div id="station-status"></div>
+        </section>
+
+        <section>
+          <h3>Build Stack</h3>
+          <div id="sandwich-stack"></div>
+        </section>
+
+        <section>
+          <h3>Ingredients</h3>
+          <div id="ingredient-buttons"></div>
+          <p id="feedback"></p>
+          <button id="undo-btn" class="btn">↩ Undo</button>
+          <button id="serve-btn" class="btn" disabled>✅ Serve</button>
+        </section>
+      </section>
+
+      <section id="game-over" class="screen" hidden>
+        <h2>Game Over</h2>
+        <p>Score: <strong id="final-score">0</strong></p>
+        <p>High Score: <strong id="final-high-score">0</strong></p>
+        <button id="play-again-btn" class="btn">🔁 Play Again</button>
+        <button id="back-menu-btn" class="btn">🏠 Main Menu</button>
+      </section>
+    </main>
+
+    <script src="ingredients.js"></script>
+    <script src="recipes.js"></script>
+    <script src="stations.js"></script>
+    <script src="ui.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
